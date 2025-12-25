@@ -1,0 +1,5 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.EWUEASE" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+</resources>
